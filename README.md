@@ -1,4 +1,4 @@
-# 📊 Banking Risk Analytics Dashboard (Power BI)
+# 📊 Banking Risk Analytics Dashboard
 
 ## 📌 Project Overview
 This project focuses on **risk analytics in the banking and financial services domain**.  
